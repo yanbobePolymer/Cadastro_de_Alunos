@@ -27,7 +27,7 @@ The folks over at [Pavlov](https://usepavlov.com/) have released an excellent
 [containerized version of haystack](https://github.com/pavlovml/match) for
 easy scaling and deployment.
 
-# argocd
+# zaplocker
 
 ### [Install and setup haystack](http://haystack.readthedocs.io/en/latest/start.html)
 
